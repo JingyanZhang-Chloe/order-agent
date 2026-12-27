@@ -1,0 +1,19 @@
+{
+  "fish": [
+    {
+      "name": "salmon",
+      "quantity": 100,
+      "expiration date": "2027-05-01"
+    },
+    {
+      "name": "tuna",
+      "quantity": 50,
+      "expiration date": "2027-05-01"
+    },
+    {
+      "name": "bar",
+      "quantity": 20,
+      "expiration date": "2027-04-01"
+    }
+  ]
+}
