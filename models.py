@@ -3,11 +3,14 @@ import datetime
 from catalog import ProductName
 
 
-class Order(BaseModel):
+class OrderLine(BaseModel):
     product_name: ProductName
     quantity: int | None = Field(None, gt=0, description="Only if the customer states a number")
     receive_date: datetime.date | None = Field(None, description="Only if the customer states a date")
 
 
-class Orders(BaseModel):
-    orders: list[Order] = Field(description="List of orders")
+class Extraction(BaseModel):
+    lines: list[OrderLine] = Field(description="Items you could map to a catalog product")
+    unclear: list[str] = Field(description="Parts of the message you could not map or understand")
+    question_for_customer: str | None = Field(
+        None, description="One short question if something is unclear or missing, else null")
