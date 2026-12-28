@@ -1,0 +1,17 @@
+{
+  "status": "AUTO_ORDER",
+  "to_customer": null,
+  "to_worker": [],
+  "order": [
+    {
+      "product_name": "salmon",
+      "quantity": 3,
+      "receive_date": "2026-12-30"
+    },
+    {
+      "product_name": "bar",
+      "quantity": 6,
+      "receive_date": "2026-12-30"
+    }
+  ]
+}
