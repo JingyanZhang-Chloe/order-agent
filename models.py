@@ -1,3 +1,4 @@
+from typing import Literal
 from pydantic import BaseModel, Field
 import datetime
 from catalog import ProductName
@@ -14,3 +15,10 @@ class Extraction(BaseModel):
     unclear: list[str] = Field(description="Parts of the message you could not map or understand")
     question_for_customer: str | None = Field(
         None, description="One short question if something is unclear or missing, else null")
+
+
+class Decision(BaseModel):
+    status: Literal["AUTO_ORDER", "ASK_CUSTOMER", "NEEDS_HUMAN"]
+    to_customer: str | None = None
+    to_worker: list[str] = []
+    order: list[OrderLine] = []
